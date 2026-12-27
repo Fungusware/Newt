@@ -1,0 +1,22 @@
+Newt - licence
+Copyright (c) 2026 Fungusware. All rights reserved.
+
+1. You may install and use Newt free of charge for personal, non-commercial purposes.
+
+2. Use in or for a business, government body or other organisation needs written permission
+   from Fungusware first. Ask at https://support.fungusware.com
+
+3. You may pass on the unmodified download to others, free of charge. You may not sell it,
+   rent it or include it in another product.
+
+4. You may not modify, decompile or reverse engineer Newt, except where the law allows it
+   regardless, or where needed to debug changes to the LGPL library it uses (see point 5).
+
+5. Newt includes third-party components under their own licences, listed in
+   THIRD-PARTY-NOTICES.txt. Those licences apply to those components and override this one
+   for them. SMBLibrary (LGPL-3.0-or-later) is a separate file, SMBLibrary.dll, which you may
+   replace with your own build of it. Its source is at https://github.com/TalAloni/SMBLibrary
+
+6. Newt is provided "as is", without warranty of any kind. To the extent the law allows,
+   Fungusware is not liable for any loss or damage from using it, including lost or damaged
+   files. Keep backups of anything that matters.
