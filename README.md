@@ -20,7 +20,7 @@ irm https://raw.githubusercontent.com/Fungusware/Newt/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/Fungusware/Newt/main/install.sh | sh
 ```
 
-Run the same line again to update. Close Newt first. To read a script before you run it, open its address in a browser.
+Newt says when there is a newer version and can update itself (Help > Check for updates). Running the same line again also updates; close Newt first. To read a script before you run it, open its address in a browser.
 
 ### By hand
 
