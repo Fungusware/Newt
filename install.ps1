@@ -28,7 +28,11 @@
         Expand-Archive (Join-Path $temp $file) $new
         if (Test-NewtRunning) { throw 'Newt is running. Close it, then run this again. If you just closed it, wait a minute.' }
         if (Test-Path $dir) { Rename-Item $dir $old }
-        try { Rename-Item $new $dir } catch { if (Test-Path $old) { Rename-Item $old $dir }; throw }
+        # Antivirus can hold the freshly unzipped folder for a while, so keep trying for 30 seconds.
+        for ($try = 1; ; $try++) {
+            try { Rename-Item $new $dir; break }
+            catch { if ($try -lt 30) { Start-Sleep 1; continue }; if (Test-Path $old) { Rename-Item $old $dir }; throw }
+        }
         Remove-Item $old -Recurse -Force -ErrorAction SilentlyContinue
 
         $link = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Programs')) 'Newt.lnk'))
