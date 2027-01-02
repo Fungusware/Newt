@@ -1,5 +1,6 @@
 Newt includes the following third-party components. Their licences follow.
 
+- 7-Zip 26.07 (LGPL-2.1-or-later, parts BSD; unRAR code under its own restriction: see 7zip-License.txt) Copyright (C) 1999-2026 Igor Pavlov. Source: https://github.com/ip7z/7zip
 - AWSSDK.Core 4.1.1.1 (Apache-2.0) Amazon Web Services
 - AWSSDK.Extensions.Numerics 4.1.0 (Apache-2.0) Amazon Web Services
 - AWSSDK.S3 4.1.1 (Apache-2.0) Amazon Web Services

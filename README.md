@@ -39,7 +39,7 @@ Everything Newt needs is included; there is no .NET to install. The files are no
 - Two panels with tabs, bookmarks, breadcrumbs, quick filter and keyboard shortcuts in the Norton Commander and Servant Salamander tradition.
 - Copy, move and delete in the background. Anything destructive asks first.
 - Servers next to local drives: SFTP, FTP and FTPS, Windows shares (SMB), NFS, Amazon S3 and Azure Blob Storage, with an Azure sign-in browser.
-- Viewer and quick view, find, batch rename, folder compare, checksums, zip and tar as folders.
+- Viewer and quick view, find, batch rename, folder compare, checksums, archives as folders (7z, rar, zip, tar, cab, iso and many more, with passwords), using the included 7-Zip.
 - Drag and drop and clipboard with Windows Explorer, and Explorer's right-click menu.
 - Light, dark and other themes.
 - Optionally shares saved connections and bookmarks between your computers through a folder you choose, encrypted with a passphrase.
